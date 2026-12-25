@@ -123,3 +123,7 @@ two-hour workload. Never collapse those boundaries.
 4. Preserve unrelated work and protected releases.
 5. Report the user-visible QLC+ result first, then evidence and one focused
    next action.
+
+## Shared engineering workflow
+
+Read [docs/engineering-workflow.md](docs/engineering-workflow.md) for bounded implementation, risk-scaled verification, branch coordination and release evidence. Existing project-specific requirements and release gates above remain controlling. Do not treat this workflow as authorization to build or deploy outside the current issue.
